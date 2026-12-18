@@ -1,0 +1,6 @@
+{
+  "name": "LoopShot AI",
+  "description": "AI-powered automatic game-playing assistant for Loop Shot using screen capture, local vision analysis, Gemini reasoning, and Accessibility gestures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

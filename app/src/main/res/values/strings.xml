@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LoopShot AI</string>
+    <string name="accessibility_service_label">LoopShot AI Gesture Engine</string>
+    <string name="accessibility_service_description">Performs taps and swipes on Loop Shot game elements only while AI Automation is turned ON by the user.</string>
+    <string name="notification_channel_name">LoopShot AI Automation</string>
+    <string name="notification_channel_description">Keeps screen capture and the floating AI control panel active while solving a level.</string>
+    <string name="settings_title">AI Solver Settings</string>
+</resources>
